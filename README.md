@@ -15,7 +15,7 @@ cd devsite
 docker compose up --build
 ```
 
-Then visit http://localhost:8000. See the [Docker setup guide](/docs/dev/docker.rst) for full details.
+Then visit http://localhost:3000. See the [Docker setup guide](/docs/dev/docker.rst) for full details.
 
 
 ## Looking to contribute?
